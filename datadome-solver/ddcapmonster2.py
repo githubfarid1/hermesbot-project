@@ -38,18 +38,18 @@ productheaders = {
     'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0.0.0 Safari/537.36'
 }
 #2chaptcha
-# proxypools = [
-#         "u0a8c217b562505b8-zone-custom-region-ae-session-6qFzStsfs-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
-#         "u0a8c217b562505b8-zone-custom-region-ae-session-frQNf3QYI-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
-#         "u0a8c217b562505b8-zone-custom-region-ae-session-WA24e6vnZ-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
-#         "u0a8c217b562505b8-zone-custom-region-ae-session-ASHoNxvGG-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
-#         "u0a8c217b562505b8-zone-custom-region-ae-session-3unEZbLXJ-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
-#         "u0a8c217b562505b8-zone-custom-region-ae-session-sbAZfpyvF-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
-#         "u0a8c217b562505b8-zone-custom-region-ae-session-7EzbeW0Sf-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
-#         "u0a8c217b562505b8-zone-custom-region-ae-session-vWV7BxmZL-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
-#         "u0a8c217b562505b8-zone-custom-region-ae-session-ekHRhkCF7-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
-#         "u0a8c217b562505b8-zone-custom-region-ae-session-wlfsd1cCe-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
-# ]
+proxypools = [
+"u0a8c217b562505b8-zone-custom-region-sg-session-GsiKOoRmO-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
+"u0a8c217b562505b8-zone-custom-region-sg-session-5az5C9fjA-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
+"u0a8c217b562505b8-zone-custom-region-sg-session-Ssxc6Ejc6-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
+"u0a8c217b562505b8-zone-custom-region-sg-session-lsSvUbP5r-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
+"u0a8c217b562505b8-zone-custom-region-sg-session-ghjJwHift-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
+"u0a8c217b562505b8-zone-custom-region-sg-session-JaDzmUlx9-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
+"u0a8c217b562505b8-zone-custom-region-sg-session-wILSRO4Ct-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
+"u0a8c217b562505b8-zone-custom-region-sg-session-UCgdgZCQg-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
+"u0a8c217b562505b8-zone-custom-region-sg-session-H4GTvQYJl-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
+"u0a8c217b562505b8-zone-custom-region-sg-session-Snu7YwteH-sessTime-10:u0a8c217b562505b8@43.152.113.55:2333",
+]
 
 #smart
 # proxypools = [
@@ -66,18 +66,18 @@ productheaders = {
 # ]
 
 #iproyal
-proxypools = [
-"qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-0FZ7vDwE_lifetime-10m@geo.iproyal.com:12321",
-"qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-OX22hIzq_lifetime-10m@geo.iproyal.com:12321",
-"qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-Dk9CvstP_lifetime-10m@geo.iproyal.com:12321",
-"qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-z7KB5SaH_lifetime-10m@geo.iproyal.com:12321",
-"qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-BtY4Ccgl_lifetime-10m@geo.iproyal.com:12321",
-"qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-APSCmzuz_lifetime-10m@geo.iproyal.com:12321",
-"qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-h48fSNQ8_lifetime-10m@geo.iproyal.com:12321",
-"qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-TeCMjniX_lifetime-10m@geo.iproyal.com:12321",
-"qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-IBii2U8R_lifetime-10m@geo.iproyal.com:12321",
-"qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-HVEcMywR_lifetime-10m@geo.iproyal.com:12321",
-]
+# proxypools = [
+# "qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-0FZ7vDwE_lifetime-10m@geo.iproyal.com:12321",
+# "qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-OX22hIzq_lifetime-10m@geo.iproyal.com:12321",
+# "qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-Dk9CvstP_lifetime-10m@geo.iproyal.com:12321",
+# "qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-z7KB5SaH_lifetime-10m@geo.iproyal.com:12321",
+# "qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-BtY4Ccgl_lifetime-10m@geo.iproyal.com:12321",
+# "qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-APSCmzuz_lifetime-10m@geo.iproyal.com:12321",
+# "qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-h48fSNQ8_lifetime-10m@geo.iproyal.com:12321",
+# "qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-TeCMjniX_lifetime-10m@geo.iproyal.com:12321",
+# "qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-IBii2U8R_lifetime-10m@geo.iproyal.com:12321",
+# "qCVIVja9MOwhXLdq:agcOHyRhV4b6DWCn_country-ae,id_session-HVEcMywR_lifetime-10m@geo.iproyal.com:12321",
+# ]
 def capmonster_solver(website_url, captcha_url, cid):
     headers = {
         "Content-Type": "application/json",
@@ -162,7 +162,7 @@ def parse():
                 # print(proxy)
                 
                 response = session.get(page_url)
-                # print(response.text)
+                print(response.text)
                 # breakpoint()
                 if response.status_code == 403 or "geo.captcha-delivery.com" in response.text:
                     if 'dd=' in response.text:
@@ -173,16 +173,25 @@ def parse():
                         cid = "".join(response.headers.get('Set-Cookie')).split('datadome=')[1]
                         cid = cid.split(';')[0]
                         geo = f"https://geo.captcha-delivery.com/captcha/?initialCid={quote_plus(dd['cid'])}&hash={dd['hsh']}&cid={cid}&t={dd['t']}&referer={quote_plus(page_url)}&s={dd['s']}&e={dd['e']}"
-
-                        # if dd['t'] == "fe":
-                        #     cookie = capmonster_solver(website_url=url_with_datadome, captcha_url=geo, cid=cid)
-                        # else:
-                        #     continue
-                        cookie = capmonster_solver(website_url=url_with_datadome, captcha_url=geo, cid=cid)
+                        if dd['t'] == "fe":
+                            # breakpoint()
+                            cookie = capmonster_solver(website_url=url_with_datadome, captcha_url=geo, cid=cid)
+                        else:
+                            continue
+                        # cookie = capmonster_solver(website_url=url_with_datadome, captcha_url=geo, cid=cid)
                         return cookie
                     else:
-                        print("No dd")
-                        continue
+                        possible_paths = ["/captcha/", "/interstitial/"]
+                        for path in possible_paths:
+                            start_index = response.text.find(f"https://geo.captcha-delivery.com{path}")
+                            if start_index != -1:
+                                end_index = response.text.find('"', start_index)
+                                geo = response.text[start_index:end_index]
+                                if "t=fe" in geo:
+                                    cookie = capmonster_solver(website_url=url_with_datadome, captcha_url=geo, cid=cid)
+                                else:
+                                    print("No dd")
+                                    continue
             except Exception as e:
                 # print("error from func_captcha_url:", str(e))
                 continue
@@ -235,7 +244,7 @@ def parse():
             idx += 1
             continue
         
-
+        
         if cookie:
             cookieupdate = cookie.split(";")[0]
             cookies = {

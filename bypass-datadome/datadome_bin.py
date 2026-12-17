@@ -198,9 +198,6 @@ class DataDome:
         data = self.build()
         return json.dumps(data, indent=4)
 
-    def output_data(self):
-        data = self.build()
-        return data
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Fuck DataDome")
@@ -211,10 +208,15 @@ if __name__ == "__main__":
 
     datadome = DataDome(ddv=args.ddv, ddk=args.ddk, url=args.url)
     json_data = datadome.output_json()
+    mdict = json.loads(json_data)
     # print(json_data)
-    breakpoint()
+    # breakpoint()
 
     import requests
+    headers = mdict['headers']
+    data = mdict['payload']
+    response = requests.post('https://dd.hermes.com/js/', headers=headers, data=data)
+    breakpoint()
     headers = {
         'accept': '*/*',
         'accept-language': 'en-US,en;q=0.9,id;q=0.8',
